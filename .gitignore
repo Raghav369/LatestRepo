@@ -1,0 +1,27 @@
+node_modules
+dist
+.DS_Store
+server/public
+vite.config.ts.*
+*.tar.gz
+.git
+
+# Local runtime databases (SQLite) — should not be committed
+*.db
+*.db-shm
+*.db-wal
+aitas-vector-index.json
+
+# Logs & build artifacts
+*.log
+build-output.txt
+temp_output.txt
+
+# Replit local state
+.local/
+.upm/
+.config/
+
+# Environment files
+.env
+.env.*
